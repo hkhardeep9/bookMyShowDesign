@@ -4,4 +4,6 @@ public enum TicketStatus {
     BOOKED,
     CANCELLED,
     REFUNDED,
+    IN_PROGRESS,
+    COMPLETED,
 }
